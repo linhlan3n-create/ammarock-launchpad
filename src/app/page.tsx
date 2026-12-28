@@ -1,28 +1,28 @@
-export default function Home() {
-  return (
-    <main className="min-h-screen bg-gray-50 flex flex-col items-center justify-center p-8">
-      <div className="max-w-2xl w-full bg-white rounded-2xl shadow-lg p-8 text-center">
-        <h1 className="text-4xl font-bold text-violet-700 mb-4">ammarock</h1>
-        <p className="text-lg text-gray-600 mb-6">
-          GIWA Sepolia Launchpad
-        </p>
-        <p className="text-sm text-gray-500 mb-8">
-          Token launchpad built with the Ammora SDK
-        </p>
-
-        <div className="space-y-4">
-          <div className="p-4 bg-violet-50 rounded-lg">
-            <p className="font-medium">Chain: GIWA Sepolia (91342)</p>
-            <p className="text-sm text-gray-600">Owner fee: 1.5%</p>
+   className="w-full py-3 bg-red-500 hover:bg-red-600 text-white rounded-xl font-medium transition"
+            >
+              Disconnect
+            </button>
           </div>
-          <p className="text-sm text-gray-500">
-            Wallet connection, token creation, bonding curve trading and graduation will be added in next steps.
-          </p>
+        ) : (
+          <button
+            onClick={() => connect({ connector: connectors[0] })}
+            className="w-full py-3 bg-violet-600 hover:bg-violet-700 text-white rounded-xl font-medium transition"
+          >
+            Connect Wallet
+          </button>
+        )}
+
+        <div className="mt-8 flex gap-3">
+          <a href="/create" className="flex-1 py-2.5 bg-gray-100 hover:bg-gray-200 rounded-xl text-sm font-medium transition">
+            Create Token
+          </a>
+          <a href="/trade" className="flex-1 py-2.5 bg-gray-100 hover:bg-gray-200 rounded-xl text-sm font-medium transition">
+            Trade
+          </a>
         </div>
       </div>
 
-      {/* Powered by Ammora - bắt buộc theo yêu cầu Builder Program */}
-      <footer className="mt-12 text-center text-sm text-gray-500">
+      <footer className="mt-10 text-sm text-gray-500">
         Powered by Ammora
       </footer>
     </main>
